@@ -26,4 +26,4 @@ dev:
 # nix flake show
 [group('dev')]
 show:
-  nix flake show --all-systems --show-trace --verbose
+  nix flake show --all-systems
